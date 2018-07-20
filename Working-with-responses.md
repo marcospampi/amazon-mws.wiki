@@ -15,7 +15,7 @@ response.Headers = {
 ```
 _there's still stuff to add and fix_
 
-# Text responses handling
+# Text and binaries responses handling
 ```typescript
 async function GetFeedSubmissionResult(FeedSubmissionId: string) {
     try {
