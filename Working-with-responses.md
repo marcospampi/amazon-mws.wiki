@@ -38,5 +38,7 @@ async function GetFeedSubmissionResult(FeedSubmissionId: string) {
     }  
 }
 ```
-Whenever the object has a content-type that includes 'application/xyz', the library will throw that buffer in `response.data`, with `response.Header` you can get extended informations about the data, such as `content-type`,`content-charset` and `content-md5`. 
+Whenever the object has a content-type that includes 'application/xyz', the library will throw that buffer in `response.data`, with `response.Header` you can get extended informations about the data, such as `content-type`,`content-charset` and `content-md5`.
+
+
 You final user are free to handle the data. Next commit will include an option for raw response for all the responses.
